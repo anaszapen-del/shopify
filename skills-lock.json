@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "skills": {
+    "shopify-admin": {
+      "source": "shopify/shopify-ai-toolkit",
+      "sourceType": "github",
+      "skillPath": "skills/shopify-admin/SKILL.md",
+      "computedHash": "a2beadc8a2c4a8cec44433315b4d8156632c69da392c4e34388230ca523edea1"
+    },
+    "shopify-dev": {
+      "source": "shopify/shopify-ai-toolkit",
+      "sourceType": "github",
+      "skillPath": "skills/shopify-dev/SKILL.md",
+      "computedHash": "211824e82fe630faf98fcc8247c0a2b5ea42a80ee1aa978443e3a94b4a333120"
+    },
+    "shopify-functions": {
+      "source": "shopify/shopify-ai-toolkit",
+      "sourceType": "github",
+      "skillPath": "skills/shopify-functions/SKILL.md",
+      "computedHash": "9b9dfc2e2fc18245d0105a2c4eb5be22d43302e774626c6ad1367dd4fe3f0166"
+    },
+    "shopify-storefront-graphql": {
+      "source": "shopify/shopify-ai-toolkit",
+      "sourceType": "github",
+      "skillPath": "skills/shopify-storefront-graphql/SKILL.md",
+      "computedHash": "8770dbd9524ce05c7fbaca6edb84f9685a83c7fe368436f5500f0b68480eeef5"
+    },
+    "ui-ux-pro-max": {
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
+      "computedHash": "0a413bf988d06481f69bb81df2070741c3ba12dd9f1be2706d57f259c905992d"
+    }
+  }
+}
